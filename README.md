@@ -23,7 +23,10 @@ Cleaning (`prepare_data.py`): removed duplicates, non-product codes, non-positiv
     streamlit run app.py
 
 ## Screenshots
-Add 2 screenshots here.
+<img width="954" height="478" alt="image" src="https://github.com/user-attachments/assets/866dafd2-333d-4313-8a0f-880102f614e9" />
+<img width="950" height="389" alt="image" src="https://github.com/user-attachments/assets/ea16832e-77ff-4bc9-92d7-7fd8662164aa" />
+
+
 
 ## Business recommendations
 1. **Reduce UK dependence.** The UK brings about 85% of net revenue. Test targeted campaigns in the Netherlands, EIRE and Germany, the next three markets.
