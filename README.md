@@ -2,7 +2,9 @@
 
 Interactive BI dashboard built with Streamlit, Pandas and Plotly (BIDM Assignment 3).
 
-**Live app:** ADD-YOUR-STREAMLIT-URL
+## Live Demo
+
+[Open Interactive Dashboard](YOUR_STREAMLIT_URL)
 
 ## Features
 - Filters for date range, country and customer type, with empty-state messages
